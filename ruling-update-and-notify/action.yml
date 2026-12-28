@@ -112,7 +112,7 @@ runs:
 
     - name: Post ruling diff comment
       if: steps.commit-ruling-update.outputs.update-sha != ''
-      uses: SonarSource/core-languages-tooling-public/ruling-diff-comment@v1
+      uses: SonarSource/analysis-platform-tooling-public/ruling-diff-comment@v1
       with:
         pr-number: ${{ github.event.pull_request.number }}
         repository: ${{ github.repository }}
