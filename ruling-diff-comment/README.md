@@ -193,7 +193,7 @@ required in this mode. Python 3.10+ is sufficient; there are no package dependen
 
 ```bash
 cd /path/to/analyzer-checkout
-python3 /path/to/core-languages-tooling-public/ruling-diff-comment/ \
+python3 /path/to/analysis-platform-tooling-public/ruling-diff-comment/ \
   --dry-run \
   --base-sha HEAD~1 \
   --head-sha HEAD \
@@ -264,7 +264,7 @@ package-download credentials for a cold-cache enhancer install,
 then run from an analyzer checkout with committed SARIF expectation changes:
 
 ```bash
-tooling=/path/to/core-languages-tooling-public/ruling-diff-comment
+tooling=/path/to/analysis-platform-tooling-public/ruling-diff-comment
 export DSPY_MODEL=gpt-4.1
 uv run --project "$tooling" --frozen --extra enhancer python "$tooling/" \
   --dry-run --base-sha origin/master --head-sha HEAD \

@@ -50,7 +50,7 @@ notify_merger:
     contents: read
     pull-requests: write
   steps:
-    - uses: SonarSource/core-languages-tooling-public/pvf-notify-merger@v1
+    - uses: SonarSource/analysis-platform-tooling-public/pvf-notify-merger@v1
       with:
         merged-sha: ${{ github.sha }}
         previous-sha: ${{ github.event.before }}

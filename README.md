@@ -1,4 +1,4 @@
-# core-languages-tooling-public
+# analysis-platform-tooling-public
 
 Development tooling owned by the Analysis Platform squad — For artifacts accessible from public repos
 
